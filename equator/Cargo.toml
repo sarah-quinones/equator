@@ -13,4 +13,4 @@ keywords = ["assert"]
 equator-macro = { version = "0.5.0", path = "../equator-macro" }
 
 [dev-dependencies]
-assert2 = "0.3.14"
+assert2 = "0.4.1"
